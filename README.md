@@ -54,7 +54,7 @@ An interactive Power BI dashboard analyzing **order demand, revenue, products, c
 
 ## 💼 Experience
 
-**Junior Data Analyst — Obiveri Limited**
+**Data Analyst — Obiveri Limited**
 *August 2025 – Present*
 
 Hands-on experience working with data analysis projects, business-focused analysis, data cleaning, visualization, and dashboard development using SQL, Excel, Power Query, and Power BI.
