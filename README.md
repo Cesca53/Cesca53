@@ -4,9 +4,7 @@
 
 I’m a Data Analyst passionate about turning raw data into meaningful insights that help businesses understand performance and make better decisions.
 
-I work with **SQL, Power BI, Excel, Power Query** to clean, analyze, visualize, and communicate data.
-
-Currently gaining hands-on experience as a **Junior Data Analyst at Obiveri Limited**, while building practical analytics projects across e-commerce, profitability, demand, inventory, and other business areas.
+I am currently gaining hands-on experience as a **Data Analyst at Obiveri Limited**, while building practical analytics projects across e-commerce, profitability, demand, inventory, and other business areas.
 
 ---
 
